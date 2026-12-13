@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Geography Facts Generator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><small>WORLD EXPLORER • AI VIDEO PROMPT STUDIO</small><h1>AI Geography<br><span>Facts Generator</span></h1><p>Turn fascinating places, landforms and geographical discoveries into short-form video scripts and Google Flow prompts.</p><div class="tags"><span>🌍 3D Earth</span><span>🛰️ Satellite maps</span><span>🎬 Google Flow</span></div></header>
+<main>
+<section class="panel"><h2>01 — Build your geography episode</h2>
+<div class="grid">
+<label>Category<select id="category"><option>Country facts</option><option>Volcano facts</option><option>Mountain facts</option><option>Island facts</option><option>Geography mysteries</option><option>World geography records</option><option>Strange borders and boundaries</option><option>Rivers, lakes and oceans</option></select></label>
+<label>Topic or place<input id="topic" placeholder="e.g. Mount Pinatubo, Philippines"></label>
+<label>Narration language<select id="language"><option>Tagalog</option><option>English</option></select></label>
+<label>Video duration<select id="duration"><option value="50">50 seconds — 5 scenes</option><option value="30">30 seconds — 3 scenes</option><option value="60">60 seconds — 6 scenes</option></select></label>
+<label>Video format<select id="ratio"><option>9:16 vertical</option><option>16:9 widescreen</option></select></label>
+<label>Visual approach<select id="visual"><option>Cinematic 3D Earth and satellite-map animation</option><option>Map-only satellite and topographic visualization, no people or buildings</option><option>Realistic geography documentary with aerial landscape shots</option></select></label>
+</div>
+<div class="checks"><label><input id="continuous" type="checkbox" checked> Continuous story and visual flow</label><label><input id="didyouknow" type="checkbox"> Start with “Did you know?”</label><label><input id="labels" type="checkbox" checked> Add map labels and highlights</label><label><input id="nooutro" type="checkbox" checked> No outro</label></div>
+<button id="generate">Generate Geography Episode</button><p class="hint">Tip: Enter a specific place or subject. Verify important facts and dates before publishing.</p>
+</section>
+<section class="panel"><div class="outhead"><div><h2>02 — Your episode</h2><p id="summary">Narration and scene-by-scene prompts will appear here.</p></div><div><button class="secondary" id="copyAll">Copy all</button> <button class="secondary" id="download">Download TXT</button></div></div><div id="results"><div class="empty">🌐 Your geography episode is waiting to be generated.</div></div></section>
+</main><footer>Creative prompt tool only. Verify geographical claims, measurements, dates and records using reliable sources before publishing.</footer><script src="script.js"></script></body></html>
